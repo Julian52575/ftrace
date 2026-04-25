@@ -1,0 +1,175 @@
+Symbol __dl_rtld_di_serinfo_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_audit_symbind_alt_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_allocate_tls_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_allocate_tls_init_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol ___nptl_change_stack_perm_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_deallocate_tls_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_x86_get_cpu_features_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_signal_exception_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_catch_exception_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol ___tls_get_addr_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_exception_free_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_debug_state_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_get_tls_static_info_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_find_dso_for_object_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol ___rtld_version_placeholder_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_fatal_printf_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol ___tunable_get_val_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_signal_error_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_exception_create_format_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_mcount_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_catch_error_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_exception_create_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol __dl_audit_preinit_ has shndx _13_
+Associated header size: 4000000000000000
+Symbol ___libc_start_main_ has shndx _0_
+Associated header size: 40
+Symbol _write_ has shndx _0_
+Associated header size: 40
+Symbol _strlen_ has shndx _0_
+Associated header size: 40
+Symbol ___stack_chk_fail_ has shndx _0_
+Associated header size: 40
+Symbol ___cxa_finalize_ has shndx _0_
+Associated header size: 40
+Symbol _deregister_tm_clones_ has shndx _16_
+Associated header size: 38004000000000
+Symbol _register_tm_clones_ has shndx _16_
+Associated header size: 38004000000000
+Symbol ___do_global_dtors_aux_ has shndx _16_
+Associated header size: 38004000000000
+Symbol _frame_dummy_ has shndx _16_
+Associated header size: 38004000000000
+Symbol ___libc_start_main@GLIBC_2.34_ has shndx _0_
+Associated header size: 40
+Symbol _write@GLIBC_2.2.5_ has shndx _0_
+Associated header size: 40
+Symbol __fini_ has shndx _17_
+Associated header size: c00380040000000
+Symbol _strlen@GLIBC_2.2.5_ has shndx _0_
+Associated header size: 40
+Symbol ___stack_chk_fail@GLIBC_2.4_ has shndx _0_
+Associated header size: 40
+Symbol _toto_ has shndx _16_
+Associated header size: 38004000000000
+Symbol _tutu_ has shndx _16_
+Associated header size: 38004000000000
+Symbol __start_ has shndx _16_
+Associated header size: 38004000000000
+Symbol _main_ has shndx _16_
+Associated header size: 38004000000000
+Symbol ___cxa_finalize@GLIBC_2.2.5_ has shndx _0_
+Associated header size: 40
+Symbol __init_ has shndx _12_
+Associated header size: 0
+/home/julian/epitech/ftrace/toto.out at address 0x000056750f2a6000->0x000056750f2a7000 (offset 0x1000) :
+	_init
+		0x000056750f2a6000->	0x000056750f2a6000 (local 0x1000) (size 0x0).
+	__cxa_finalize@GLIBC_2.2.5
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	main
+		0x000056750f2a626d->	0x000056750f2a62f9 (local 0x126d) (size 0x8c).
+	_start
+		0x000056750f2a60a0->	0x000056750f2a60c6 (local 0x10a0) (size 0x26).
+	tutu
+		0x000056750f2a6189->	0x000056750f2a61fb (local 0x1189) (size 0x72).
+	toto
+		0x000056750f2a61fb->	0x000056750f2a626d (local 0x11fb) (size 0x72).
+	__stack_chk_fail@GLIBC_2.4
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	strlen@GLIBC_2.2.5
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	_fini
+		0x000056750f2a62fc->	0x000056750f2a62fc (local 0x12fc) (size 0x0).
+	write@GLIBC_2.2.5
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	__libc_start_main@GLIBC_2.34
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	frame_dummy
+		0x000056750f2a6180->	0x000056750f2a6180 (local 0x1180) (size 0x0).
+	__do_global_dtors_aux
+		0x000056750f2a6140->	0x000056750f2a6140 (local 0x1140) (size 0x0).
+	register_tm_clones
+		0x000056750f2a6100->	0x000056750f2a6100 (local 0x1100) (size 0x0).
+	deregister_tm_clones
+		0x000056750f2a60d0->	0x000056750f2a60d0 (local 0x10d0) (size 0x0).
+	__cxa_finalize
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	__stack_chk_fail
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	strlen
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	write
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+	__libc_start_main
+		0x000056750f2a5000->	0x000056750f2a5000 (local 0x0) (size 0x0).
+/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 at address 0x00007982cebd2000->0x00007982cebfc000 (offset 0x2000) :
+	_dl_audit_preinit
+		0x00007982cebeb660->	0x00007982cebeb72d (local 0x1b660) (size 0xcd).
+	_dl_exception_create
+		0x00007982cebd4aa0->	0x00007982cebd4b94 (local 0x4aa0) (size 0xf4).
+	_dl_catch_error
+		0x00007982cebed3d0->	0x00007982cebed415 (local 0x1d3d0) (size 0x45).
+	_dl_mcount
+		0x00007982cebe07b0->	0x00007982cebe0a07 (local 0x107b0) (size 0x257).
+	_dl_exception_create_format
+		0x00007982cebd4ba0->	0x00007982cebd500c (local 0x4ba0) (size 0x46c).
+	_dl_signal_error
+		0x00007982cebed160->	0x00007982cebed1b3 (local 0x1d160) (size 0x53).
+	__tunable_get_val
+		0x00007982cebe7d70->	0x00007982cebe7ddd (local 0x17d70) (size 0x6d).
+	_dl_fatal_printf
+		0x00007982cebdff20->	0x00007982cebdffc9 (local 0xff20) (size 0xa9).
+	__rtld_version_placeholder
+		0x00007982cebfb310->	0x00007982cebfb315 (local 0x2b310) (size 0x5).
+	_dl_find_dso_for_object
+		0x00007982cebde1d0->	0x00007982cebde294 (local 0xe1d0) (size 0xc4).
+	_dl_get_tls_static_info
+		0x00007982cebe43f0->	0x00007982cebe4409 (local 0x143f0) (size 0x19).
+	_dl_debug_state
+		0x00007982cebd3300->	0x00007982cebd3305 (local 0x3300) (size 0x5).
+	_dl_exception_free
+		0x00007982cebd5010->	0x00007982cebd5033 (local 0x5010) (size 0x23).
+	__tls_get_addr
+		0x00007982cebe81d0->	0x00007982cebe8211 (local 0x181d0) (size 0x41).
+	_dl_catch_exception
+		0x00007982cebed2e0->	0x00007982cebed3c3 (local 0x1d2e0) (size 0xe3).
+	_dl_signal_exception
+		0x00007982cebed110->	0x00007982cebed158 (local 0x1d110) (size 0x48).
+	_dl_x86_get_cpu_features
+		0x00007982cebea7d0->	0x00007982cebea7dc (local 0x1a7d0) (size 0xc).
+	_dl_deallocate_tls
+		0x00007982cebe4a70->	0x00007982cebe4af3 (local 0x14a70) (size 0x83).
+	__nptl_change_stack_perm
+		0x00007982cebd51b0->	0x00007982cebd51eb (local 0x51b0) (size 0x3b).
+	_dl_allocate_tls_init
+		0x00007982cebe44f0->	0x00007982cebe4791 (local 0x144f0) (size 0x2a1).
+	_dl_allocate_tls
+		0x00007982cebe47a0->	0x00007982cebe4a67 (local 0x147a0) (size 0x2c7).
+	_dl_audit_symbind_alt
+		0x00007982cebeb730->	0x00007982cebeb8f1 (local 0x1b730) (size 0x1c1).
+	_dl_rtld_di_serinfo
+		0x00007982cebdaf60->	0x00007982cebdb233 (local 0xaf60) (size 0x2d3).
+

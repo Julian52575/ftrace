@@ -1,0 +1,304 @@
+Symbol __dl_rtld_di_serinfo_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_audit_symbind_alt_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_allocate_tls_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_allocate_tls_init_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol ___nptl_change_stack_perm_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_deallocate_tls_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_x86_get_cpu_features_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_signal_exception_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_catch_exception_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol ___tls_get_addr_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_exception_free_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_debug_state_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_get_tls_static_info_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_find_dso_for_object_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol ___rtld_version_placeholder_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_fatal_printf_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol ___tunable_get_val_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_signal_error_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_exception_create_format_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_mcount_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_catch_error_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_exception_create_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol __dl_audit_preinit_ has shndx _13_
+Associated section size: 0x4000000000000000
+Addr of first byte: 0x0000000040000000
+Offset of section: 0x000003a668000000
+type 16793088:	idk
+Symbol ___libc_start_main_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol _write_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol _strlen_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol ___stack_chk_fail_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol ___cxa_finalize_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol _deregister_tm_clones_ has shndx _16_
+Associated section size: 0x38004000000000
+Addr of first byte: 0x0000000000000040
+Offset of section: 0x0000000000002ac0
+type 1:	Header of a SHT_DYNSYM section.
+Symbol _register_tm_clones_ has shndx _16_
+Associated section size: 0x38004000000000
+Addr of first byte: 0x0000000000000040
+Offset of section: 0x0000000000002ac0
+type 1:	Header of a SHT_DYNSYM section.
+Symbol ___do_global_dtors_aux_ has shndx _16_
+Associated section size: 0x38004000000000
+Addr of first byte: 0x0000000000000040
+Offset of section: 0x0000000000002ac0
+type 1:	Header of a SHT_DYNSYM section.
+Symbol _frame_dummy_ has shndx _16_
+Associated section size: 0x38004000000000
+Addr of first byte: 0x0000000000000040
+Offset of section: 0x0000000000002ac0
+type 1:	Header of a SHT_DYNSYM section.
+Symbol ___libc_start_main@GLIBC_2.34_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol _write@GLIBC_2.2.5_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol __fini_ has shndx _17_
+Associated section size: 0xc00380040000000
+Addr of first byte: 0xc000000000000000
+Offset of section: 0x000000000000002a
+type 2684354560:	idk
+Symbol _strlen@GLIBC_2.2.5_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol ___stack_chk_fail@GLIBC_2.4_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol _toto_ has shndx _16_
+Associated section size: 0x38004000000000
+Addr of first byte: 0x0000000000000040
+Offset of section: 0x0000000000002ac0
+type 1:	Header of a SHT_DYNSYM section.
+Symbol _tutu_ has shndx _16_
+Associated section size: 0x38004000000000
+Addr of first byte: 0x0000000000000040
+Offset of section: 0x0000000000002ac0
+type 1:	Header of a SHT_DYNSYM section.
+Symbol __start_ has shndx _16_
+Associated section size: 0x38004000000000
+Addr of first byte: 0x0000000000000040
+Offset of section: 0x0000000000002ac0
+type 1:	Header of a SHT_DYNSYM section.
+Symbol _main_ has shndx _16_
+Associated section size: 0x38004000000000
+Addr of first byte: 0x0000000000000040
+Offset of section: 0x0000000000002ac0
+type 1:	Header of a SHT_DYNSYM section.
+Symbol ___cxa_finalize@GLIBC_2.2.5_ has shndx _0_
+Associated section size: 0x40
+Addr of first byte: 0x00000001003e0003
+Offset of section: 0x00000000000010a0
+type 65794:	Header of a SHT_SYMTAB section.
+Symbol __init_ has shndx _12_
+Associated section size: 0x0
+Addr of first byte: 0x0000004000000000
+Offset of section: 0x00002ac000000000
+type 4063235:	Header of a SHT_SYMTAB section.
+/home/julian/epitech/ftrace/toto.out at address 0x00005831c8bb2000->0x00005831c8bb3000 (offset 0x1000) :
+	_init
+		0x00005831c8bb2000->	0x00005831c8bb2000 (local 0x1000) (size 0x0).
+	__cxa_finalize@GLIBC_2.2.5
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	main
+		0x00005831c8bb226d->	0x00005831c8bb22f9 (local 0x126d) (size 0x8c).
+	_start
+		0x00005831c8bb20a0->	0x00005831c8bb20c6 (local 0x10a0) (size 0x26).
+	tutu
+		0x00005831c8bb2189->	0x00005831c8bb21fb (local 0x1189) (size 0x72).
+	toto
+		0x00005831c8bb21fb->	0x00005831c8bb226d (local 0x11fb) (size 0x72).
+	__stack_chk_fail@GLIBC_2.4
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	strlen@GLIBC_2.2.5
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	_fini
+		0x00005831c8bb22fc->	0x00005831c8bb22fc (local 0x12fc) (size 0x0).
+	write@GLIBC_2.2.5
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	__libc_start_main@GLIBC_2.34
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	frame_dummy
+		0x00005831c8bb2180->	0x00005831c8bb2180 (local 0x1180) (size 0x0).
+	__do_global_dtors_aux
+		0x00005831c8bb2140->	0x00005831c8bb2140 (local 0x1140) (size 0x0).
+	register_tm_clones
+		0x00005831c8bb2100->	0x00005831c8bb2100 (local 0x1100) (size 0x0).
+	deregister_tm_clones
+		0x00005831c8bb20d0->	0x00005831c8bb20d0 (local 0x10d0) (size 0x0).
+	__cxa_finalize
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	__stack_chk_fail
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	strlen
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	write
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+	__libc_start_main
+		0x00005831c8bb1000->	0x00005831c8bb1000 (local 0x0) (size 0x0).
+/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2 at address 0x00007f214a386000->0x00007f214a3b0000 (offset 0x2000) :
+	_dl_audit_preinit
+		0x00007f214a39f660->	0x00007f214a39f72d (local 0x1b660) (size 0xcd).
+	_dl_exception_create
+		0x00007f214a388aa0->	0x00007f214a388b94 (local 0x4aa0) (size 0xf4).
+	_dl_catch_error
+		0x00007f214a3a13d0->	0x00007f214a3a1415 (local 0x1d3d0) (size 0x45).
+	_dl_mcount
+		0x00007f214a3947b0->	0x00007f214a394a07 (local 0x107b0) (size 0x257).
+	_dl_exception_create_format
+		0x00007f214a388ba0->	0x00007f214a38900c (local 0x4ba0) (size 0x46c).
+	_dl_signal_error
+		0x00007f214a3a1160->	0x00007f214a3a11b3 (local 0x1d160) (size 0x53).
+	__tunable_get_val
+		0x00007f214a39bd70->	0x00007f214a39bddd (local 0x17d70) (size 0x6d).
+	_dl_fatal_printf
+		0x00007f214a393f20->	0x00007f214a393fc9 (local 0xff20) (size 0xa9).
+	__rtld_version_placeholder
+		0x00007f214a3af310->	0x00007f214a3af315 (local 0x2b310) (size 0x5).
+	_dl_find_dso_for_object
+		0x00007f214a3921d0->	0x00007f214a392294 (local 0xe1d0) (size 0xc4).
+	_dl_get_tls_static_info
+		0x00007f214a3983f0->	0x00007f214a398409 (local 0x143f0) (size 0x19).
+	_dl_debug_state
+		0x00007f214a387300->	0x00007f214a387305 (local 0x3300) (size 0x5).
+	_dl_exception_free
+		0x00007f214a389010->	0x00007f214a389033 (local 0x5010) (size 0x23).
+	__tls_get_addr
+		0x00007f214a39c1d0->	0x00007f214a39c211 (local 0x181d0) (size 0x41).
+	_dl_catch_exception
+		0x00007f214a3a12e0->	0x00007f214a3a13c3 (local 0x1d2e0) (size 0xe3).
+	_dl_signal_exception
+		0x00007f214a3a1110->	0x00007f214a3a1158 (local 0x1d110) (size 0x48).
+	_dl_x86_get_cpu_features
+		0x00007f214a39e7d0->	0x00007f214a39e7dc (local 0x1a7d0) (size 0xc).
+	_dl_deallocate_tls
+		0x00007f214a398a70->	0x00007f214a398af3 (local 0x14a70) (size 0x83).
+	__nptl_change_stack_perm
+		0x00007f214a3891b0->	0x00007f214a3891eb (local 0x51b0) (size 0x3b).
+	_dl_allocate_tls_init
+		0x00007f214a3984f0->	0x00007f214a398791 (local 0x144f0) (size 0x2a1).
+	_dl_allocate_tls
+		0x00007f214a3987a0->	0x00007f214a398a67 (local 0x147a0) (size 0x2c7).
+	_dl_audit_symbind_alt
+		0x00007f214a39f730->	0x00007f214a39f8f1 (local 0x1b730) (size 0x1c1).
+	_dl_rtld_di_serinfo
+		0x00007f214a38ef60->	0x00007f214a38f233 (local 0xaf60) (size 0x2d3).
+

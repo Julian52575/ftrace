@@ -1,0 +1,7 @@
+coding-style-reports.log
+*.out
+*.o
+ftrace
+*.a
+*.o
+.gdb*
